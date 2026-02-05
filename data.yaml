@@ -1,0 +1,6 @@
+path: dataset/trainval   # root folder
+train: images/train      # where training images are
+val: images/val          # where val images are
+
+nc: 2
+names: ["Product", "Price"]
